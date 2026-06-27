@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Nộp hồ sơ ứng tuyển</title>
+</head>
+
+<body>
+
+    <h2>Nộp hồ sơ ứng tuyển</h2>
+
+    <form action="#" method="post" enctype="multipart/form-data">
+
+        <fieldset>
+            <legend>Thông tin liên hệ</legend>
+
+            <label for="name">Họ và tên:</label>
+            <input type="text" id="name" name="name" required>
+
+            <br><br>
+
+            <label for="phone">Số điện thoại:</label>
+
+            <input type="tel" id="phone" name="phone" placeholder="0912345678" pattern="0[1-9][0-9]{8}"
+                title="Số điện thoại phải gồm 10 số, bắt đầu bằng 0" required>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Hồ sơ đính kèm</legend>
+
+            <label for="cv">
+                Tải lên CV (PDF/Word):
+            </label>
+
+            <input type="file" id="cv" name="cv" accept=".pdf,.doc,.docx" required>
+        </fieldset>
+
+        <br>
+
+        <button type="submit">
+            Nộp hồ sơ
+        </button>
+
+    </form>
+
+</body>
+
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Khảo sát dịch vụ khách hàng</title>
+</head>
+
+<body>
+
+    <h2>Khảo sát dịch vụ khách hàng</h2>
+
+    <form>
+
+        <!-- Độ tuổi -->
+        <label for="age">Độ tuổi của bạn:</label>
+        <input type="number" id="age" name="age">
+        <br><br>
+
+        <!-- Giới tính -->
+        <fieldset>
+            <legend>Giới tính của bạn là gì?</legend>
+
+            <input type="radio" id="nam" name="gender" value="Nam">
+            <label for="nam">Nam</label>
+
+            <input type="radio" id="nu" name="gender" value="Nữ">
+            <label for="nu">Nữ</label>
+
+            <input type="radio" id="khac" name="gender" value="Khác">
+            <label for="khac">Khác</label>
+        </fieldset>
+
+        <br>
+
+        <!-- Dịch vụ quan tâm -->
+        <fieldset>
+            <legend>Dịch vụ bạn đang quan tâm (có thể chọn nhiều):</legend>
+
+            <input type="checkbox" id="website" name="service">
+            <label for="website">Website</label>
+
+            <input type="checkbox" id="mobile" name="service">
+            <label for="mobile">Mobile App</label>
+
+            <input type="checkbox" id="marketing" name="service">
+            <label for="marketing">Marketing</label>
+        </fieldset>
+
+        <br>
+
+        <!-- Quốc gia -->
+        <label for="country">Quốc gia đang sinh sống:</label>
+
+        <select id="country" name="country">
+            <option value="">-- Vui lòng chọn --</option>
+            <option value="vn">Việt Nam</option>
+            <option value="jp">Nhật Bản</option>
+            <option value="us">Hoa Kỳ</option>
+        </select>
+
+        <br><br>
+
+        <button type="submit">Gửi thông tin</button>
+
+    </form>
+
+</body>
+
+</html>

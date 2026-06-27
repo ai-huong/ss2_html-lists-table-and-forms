@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài tập 3 - Biểu mẫu đăng nhập hệ thống</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 50px;
+        }
+
+        .form-container {
+            max-width: 400px;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: inline-block;
+            width: 110px;
+            font-weight: bold;
+        }
+
+        input[type="text"],
+        input[type="password"] {
+            width: 200px;
+            padding: 4px;
+            border: 1px solid #ccc;
+        }
+
+        .btn-group {
+            margin-left: 110px;
+            /* Căn thẳng hàng với các ô input */
+            margin-top: 20px;
+        }
+
+        button,
+        input[type="submit"],
+        input[type="reset"] {
+            padding: 5px 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="form-container">
+        <h2>Đăng nhập hệ thống</h2>
+
+        <form action="#" method="post">
+
+            <div class="form-group">
+                <label AksGemini for="username">Tên đăng nhập:</label>
+                <input type="text" id="username" name="username" placeholder="Nhập tên đăng nhập...">
+            </div>
+
+            <div class="form-group">
+                <label for="password">Mật khẩu:</label>
+                <input type="password" id="password" name="password" placeholder="Nhập mật khẩu...">
+            </div>
+
+            <div class="btn-group">
+                <input type="submit" value="Đăng nhập">
+                <input type="reset" value="Xóa trắng">
+            </div>
+
+        </form>
+    </div>
+
+</body>
+
+</html>
